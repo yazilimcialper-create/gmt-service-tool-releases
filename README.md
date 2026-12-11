@@ -9,11 +9,14 @@ Kurulum dosyaları **[Releases](../../releases)** sayfasındadır.
 
 | Setup | Derleyici | Kurulum yeri |
 |---|---|---|
-| `GMT-0.3.1-MinGW-setup.exe` | MinGW-w64 GCC 13.1.0 | `C:\Program Files\GMT\MinGW` |
-| `GMT-0.3.1-MSVC-setup.exe` | MSVC 2022 (19.44) | `C:\Program Files\GMT\MSVC` |
-| `GMT-0.3.1-LLVM-MinGW-setup.exe` | LLVM-MinGW Clang 17.0.6 | `C:\Program Files\GMT\LLVM-MinGW` |
+| `GMT-0.3.1-MinGW-setup.exe` | MinGW-w64 GCC 13.1.0 | `%LOCALAPPDATA%\Programs\GMT\MinGW` |
+| `GMT-0.3.1-MSVC-setup.exe` | MSVC 2022 (19.44) | `%LOCALAPPDATA%\Programs\GMT\MSVC` |
+| `GMT-0.3.1-LLVM-MinGW-setup.exe` | LLVM-MinGW Clang 17.0.6 | `%LOCALAPPDATA%\Programs\GMT\LLVM-MinGW` |
 
 Hepsi Qt 6.8.3 ile derlenmiştir ve çalışması için gereken tüm dosyaları içerir (ek bir Qt ya da Visual C++ kurulumu gerekmez).
+
+## Yönetici izni
+Kurulum yönetici izni (UAC) istemez: program kullanıcı klasörüne kurulur, kısayollar yalnızca kuran kullanıcı için oluşturulur.
 
 ## Sistem gereksinimi
 - Windows 10 veya Windows 11, 64 bit (x64)
