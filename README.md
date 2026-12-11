@@ -29,5 +29,11 @@ Kurulum yönetici izni (UAC) istemez: program kullanıcı klasörüne kurulur, k
 
 Aynı anda yalnızca bir GMT'yi "otomatik" kısayolla açın (sanal CAN hattı paylaşılır).
 
+## Sembol dosyaları
+Release sayfasında her setup için bir `…-symbols.zip` vardır. Uygulamayı çalıştırmak için gerekmez; çökme/hata analizi içindir:
+- MSVC ve LLVM-MinGW: `gmt.pdb` (Visual Studio / WinDbg)
+- MinGW: `gmt.debug` (gdb)
+- Hepsinde `gmt.map` (adres → fonksiyon eşlemesi) ve eşleşen `gmt.exe`'nin SHA256'sını veren `BENIOKU.txt`
+
 ## Not
 Bu depo yalnızca kurulum dosyalarını ve sürüm notlarını içerir; kaynak kod burada değildir. Release sayfasındaki otomatik "Source code" arşivleri yalnızca bu README'yi içerir.
